@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christian Q. Alcantara | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip to main content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header>
+    <h1>Christian Q. Alcantara</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main id="main">
+    <!-- About Section -->
+    <section id="about">
+      <h2>✨ About Me</h2>
+      <div class="about-container">
+        <img src="assets/profile.jpg" alt="Profile picture of Christian Q. Alcantara" />
+        <p>
+          Hi! I’m <strong>Christian Q. Alcantara</strong>, a web developer passionate about 
+          creating clean, responsive, and user-friendly websites. I enjoy blending design 
+          with functionality to deliver digital experiences that are accessible and effective.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>🚀 Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio built with HTML + CSS. Responsive and accessible by design.</p>
+          <a href="#">View</a>
+        </div>
+        <div class="project-card">
+          <h3>Scheduler App</h3>
+          <p>An event booking app with a clean interface and smooth user experience.</p>
+          <a href="#">View</a>
+        </div>
+        <div class="project-card">
+          <h3>Task Manager</h3>
+          <p>A to-do list application that helps organize tasks while keeping productivity in check.</p>
+          <a href="#">View</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>
+      Contact me at <a href="mailto:christianalcantara@example.com">christianalcantara@example.com</a> 
+      | &copy; <span id="year"></span>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
